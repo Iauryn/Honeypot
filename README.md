@@ -1,4 +1,4 @@
-Lauryn's Honeypot| Project status: **BETA** 
+Lauryn's Honeypot | Project status: **BETA** 
 
 # T-Pot Honeypot: Automated Threat Capture, Containment & SIEM Integration
 
